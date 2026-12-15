@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: upnp-soap
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/upnp-soap/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_upnp_soap
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: podcast-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/podcast-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_podcast_parser
+    libfuzzer: true
+    timeout: 5

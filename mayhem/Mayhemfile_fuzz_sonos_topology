@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: sonos-topology
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sonos-topology/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_sonos_topology
+    libfuzzer: true
+    timeout: 5

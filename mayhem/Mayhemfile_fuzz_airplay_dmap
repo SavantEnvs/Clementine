@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: airplay-dmap
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/airplay-dmap/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_airplay_dmap
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,7 @@
+{"MediaContainer": {"size": 3, "Directory": [
+  {"key": "1", "type": "movie", "title": "Films", "contentChangedAt": 5},
+  {"key": "3", "type": "artist", "title": "Music", "contentChangedAt": 1234,
+   "updatedAt": 99},
+  {"key": "7", "type": "artist", "title": "Old music", "updatedAt": 10,
+   "scannedAt": 20}
+]}}

@@ -1,0 +1,16 @@
+{"MediaContainer": {"size": 3, "totalSize": 1200,
+  "offset": 0, "Metadata": [
+  {"ratingKey": "101", "type": "track", "title": "Song One",
+   "grandparentTitle": "The Band", "parentTitle": "First Album",
+   "index": 1, "parentIndex": 2, "parentYear": 1999, "year": 2005,
+   "duration": 215000, "addedAt": 1700000000, "updatedAt": 1700000500,
+   "viewCount": 3, "userRating": 8.0, "parentThumb": "/library/metadata/100/thumb/1",
+   "Media": [{"bitrate": 1011, "container": "flac", "Part": [
+     {"key": "/library/parts/555/1700000000/file.flac",
+      "file": "/music/The Band/First Album/01 Song One.flac", "size": 27000000}]}]},
+  {"ratingKey": 102, "type": "track", "title": "Süß 日本",
+   "grandparentTitle": "Various Artists", "originalTitle": "Guest Singer",
+   "parentTitle": "Compilation", "index": 4, "year": 2010, "duration": 60000,
+   "Media": [{"Part": [{"key": "/library/parts/556/1/file.mp3"}]}]},
+  {"ratingKey": "103", "type": "track", "title": "No media"}
+]}}

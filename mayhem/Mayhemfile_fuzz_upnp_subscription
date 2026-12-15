@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: upnp-subscription
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/upnp-subscription/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_upnp_subscription
+    libfuzzer: true
+    timeout: 5

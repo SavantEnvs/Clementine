@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: cast-channel
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cast-channel/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cast_channel
+    libfuzzer: true
+    timeout: 5

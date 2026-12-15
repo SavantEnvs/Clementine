@@ -1,0 +1,1 @@
+http-get:*:audio/mpeg:*,http-get:*:audio/flac:*,http-get:*:audio/mp4:DLNA.ORG_PN=AAC_ISO,http-get:*:video/mp4:*,rtsp-rtp-udp:*:audio/L16:*,http-get:*:audio/x-ms-wma:*

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Example Show</title><link>http://example.com/</link><description>A show</description>
+<atom:link rel="self" href="http://example.com/feed.xml"/>
+<atom:link rel="payment" href="http://example.com/pay"/>
+<image><url>http://example.com/a.jpg</url><title>img</title></image>
+<itunes:image href="http://example.com/i.jpg"/>
+<itunes:author>Host</itunes:author><itunes:summary>Summary</itunes:summary>
+<itunes:owner><itunes:name>Owner</itunes:name><itunes:email>o@example.com</itunes:email></itunes:owner>
+<copyright>2024</copyright>
+<item><title>Ep 1</title><description>first</description><pubDate>Tue, 10 Jun 2003 04:00:00 GMT</pubDate>
+<itunes:duration>1:02:03</itunes:duration><itunes:author>Guest</itunes:author>
+<enclosure url="http://example.com/1.mp3" length="12345" type="audio/mpeg"/><guid>ep1</guid></item>
+<item><title>Ep 2</title><pubDate>Wed, 11 Jun 2003 04:00:00 +0200</pubDate><itunes:duration>95</itunes:duration>
+<enclosure url="http://example.com/2.ogg" length="1" type="audio/ogg"/></item>
+</channel></rss>

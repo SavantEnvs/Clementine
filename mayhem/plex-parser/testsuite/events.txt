@@ -1,0 +1,10 @@
+!event: ping
+data: {}
+
+event: activity
+data: {"ActivityNotification":{"event":"ended","Activity":{"type":"library.update.section","Context":{"librarySectionID":"3"}}}}
+
+: comment
+event: timeline
+data: {"TimelineEntry":[{"sectionID":3,"state":5}]}
+

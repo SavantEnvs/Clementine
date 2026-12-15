@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: plex-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/plex-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_plex_parser
+    libfuzzer: true
+    timeout: 5

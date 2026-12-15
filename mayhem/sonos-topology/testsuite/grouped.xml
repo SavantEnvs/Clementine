@@ -1,0 +1,1 @@
+<ZoneGroups><ZoneGroup Coordinator="RINCON_B" ID="RINCON_B:1"><ZoneGroupMember UUID="RINCON_A" ZoneName="Kitchen"/><ZoneGroupMember UUID="RINCON_B" ZoneName="Lounge"><Satellite UUID="RINCON_SUB" ZoneName="Lounge"/></ZoneGroupMember><ZoneGroupMember UUID="RINCON_C" ZoneName="Lounge" Invisible="1"/></ZoneGroup></ZoneGroups>

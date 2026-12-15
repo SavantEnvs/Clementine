@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: upnp-device
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/upnp-device/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_upnp_device
+    libfuzzer: true
+    timeout: 5

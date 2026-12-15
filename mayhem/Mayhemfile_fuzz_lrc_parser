@@ -1,0 +1,11 @@
+project: savantenvs/Clementine
+target: lrc-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/lrc-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_lrc_parser
+    libfuzzer: true
+    timeout: 5

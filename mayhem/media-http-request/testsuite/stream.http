@@ -1,0 +1,5 @@
+GET /s/abcdef0123456789/3?t=12 HTTP/1.1
+Host: 10.0.0.2:5500
+Range: bytes=100-199
+getcontentFeatures.dlna.org: 1
+

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<opml version="1.1"><head><title>Subs</title></head><body>
+<outline text="Folder"><outline type="rss" text="Show A" xmlUrl="http://a.example/feed" htmlUrl="http://a.example/"/>
+<outline text="Nested"><outline type="link" text="L" url="http://b.example/rss"/></outline></outline>
+<outline type="rss" title="Show C" xmlUrl="http://c.example/feed"/>
+</body></opml>
